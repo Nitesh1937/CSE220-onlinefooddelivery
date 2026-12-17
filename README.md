@@ -59,14 +59,3 @@ CSE220-onlinefooddelivery/
 ```
 
 ---
-
-## 3. How to Push This Repository with All Member Branches to GitHub
-
-1. Create a new empty repository on GitHub named **`CSE220-onlinefooddelivery`** (do not check "Add a README").
-2. Open a terminal inside `p:\Automated\CSE220-onlinefooddelivery` and run:
-
-```bash
-git remote add origin https://github.com/<your-username>/CSE220-onlinefooddelivery.git
-git push -u origin main
-git push origin pujan_gurung nitesh joshen
-```
